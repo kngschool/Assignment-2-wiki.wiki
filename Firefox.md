@@ -8,10 +8,11 @@ For developers that wanted to create their own extension, they can download thei
 Mozilla governance system is based on meritocracy. The power goes to the people who have the skill. It is based on the contributions of the people, whether they are volunteers or employees. Mozilla provides different leadership roles in its management team. 
 
 Below are a list of roles. 
+
 * Module Owners and Peers are people who leads the development of a module of code and the peers helps out 
 
 * Super-Reviewers are groups of coders that are assigned to review codes that meet the Mozilla guidelines
-*  
+ 
 * Release Drivers help guide the programmers on which bugs to fix for the next update.
 
 * Bugzilla Component Owners reviews bug reports and assign them the correct owners for fixing.
@@ -21,6 +22,7 @@ Below are a list of roles.
 * Mozilla Reps Council is the council consist of 9 members and 7 volunteer elected members. They make sure that the Mozilla Reps program is running correctly whether it is operations or financials. 
 
 * Stewards focus on the growth the community by connecting contributors to teams.
+
 * Ultimate decision Makers are the people that have the final say and there are always two members to prevent dictatorship.  
 
 
